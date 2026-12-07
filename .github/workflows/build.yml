@@ -14,5 +14,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Validate JSON encoding
+        shell: pwsh
+        run: ./scripts/check-encoding.ps1
       - run: npm ci
       - run: npm run build
+

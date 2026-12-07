@@ -34,3 +34,6 @@ dist-ssr
 .croppilot/
 
 .env
+
+.env.*
+!.env.example
